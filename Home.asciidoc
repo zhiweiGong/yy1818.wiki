@@ -1,0 +1,3 @@
+Welcome to the yy1818 wiki!
+
+这是yy1188项目所用到的launcher apk的源码，它的功能主要是录音以及播放，以及wifi的设置
